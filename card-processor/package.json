@@ -1,0 +1,22 @@
+{
+  "name": "card-processor",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "uuid": "^9.0.0",
+    "pino": "^8.15.0",
+    "pino-pretty": "^10.2.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1",
+    "@types/uuid": "^9.0.4",
+    "@types/node": "^20.8.0"
+  }
+}
